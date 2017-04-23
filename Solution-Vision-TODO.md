@@ -11,6 +11,9 @@
  - Authentication
    - While it is largely on the todo list the base auth server and integration is implementation is there allowing for a expandable code without a large rewrite.
 ### TODO
+ - Continued Authentication Support.
+   - Currently notes can still be removed and updated by any user who accesses the API.
+   - Easy fix, but I have reached my deadline.
  - Proper Database
    - Having a backend SQL database would reduce be the best option for storing all user data and notes.
    - However, using this approach adds another step to getting the server up and running which is why I went for a flat-file database. 
